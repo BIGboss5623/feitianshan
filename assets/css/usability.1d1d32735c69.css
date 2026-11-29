@@ -1,0 +1,58 @@
+.reveal{opacity:1;transform:none}body.inner{opacity:1;transform:none}section[id]{scroll-margin-top:90px}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #a87520;outline-offset:4px}.inner-content img{max-width:100%;height:auto}.inner-content p,.inner-content a{overflow-wrap:anywhere}.contact-actions{display:flex;flex-wrap:wrap;gap:12px;margin:24px 0}.contact-actions a{display:inline-flex;align-items:center;min-height:48px;padding:12px 20px;background:#12372a;color:#fff;border-radius:8px}.inner .site-header{flex-wrap:wrap}.inner .main-nav{gap:16px}@media(max-width:900px){.inner .main-nav{display:flex;position:static;padding:0;background:transparent;flex-direction:row;flex-wrap:wrap;font-size:13px}.inner .site-header{height:auto;min-height:92px;padding-top:16px;padding-bottom:16px;gap:12px}.inner .site-header .brand{width:100%}}@media(prefers-reduced-motion:reduce){.hero-bg{animation:none!important}}
+@media(max-width:480px){.inner-hero h1{font-size:clamp(32px,10vw,40px);line-height:1.2}.inner-hero{padding-top:65px;padding-bottom:55px;min-height:48vh}}
+
+/* Keep the landscape photography central, with calmer type and clearer actions. */
+body{font-family:system-ui,-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;line-height:1.85}
+h1,h2,h3{text-wrap:balance}
+.hero h1{line-height:1.35;letter-spacing:.03em}
+.hero-intro{line-height:1.95;max-width:640px}
+.hero-actions,.plan-actions{flex-wrap:wrap;gap:14px}
+.button{min-height:48px;align-content:center;border-radius:9px}
+.main-nav a{font-size:15px;padding-block:10px}
+.topline{font-size:14px}
+.brand small{font-size:12px;letter-spacing:.13em}
+.story-copy p,.stay-feature p,.film-copy>p,.inner-content p,.inner-content li{font-size:16px;line-height:1.95}
+.section-title h2,.film-copy h2{line-height:1.45}
+.notice-track span{font-size:14px}
+.notice-strip{gap:16px}
+.media-card,.stay-feature,.destination-card,.film-card{border-radius:16px;overflow:hidden}
+.media-card span{font-size:15px}
+.film-card video{display:block;width:100%}
+.story-photo{border-radius:18px;overflow:hidden}
+.story-photo figcaption,.destination-card span,.plan-card small{font-size:14px;line-height:1.8}
+.plan-card{border-radius:20px}
+.plan-card h2{line-height:1.45}
+.links-section{gap:22px}
+.links-section nav{display:flex;flex-wrap:wrap;gap:10px 20px}
+.links-section nav a{padding-block:8px;font-size:14px}
+.footer{font-size:14px;gap:24px}
+.footer a{padding-block:8px}
+.inner-hero h1{font-size:clamp(36px,6vw,70px);line-height:1.35}
+.inner-hero .crumb{font-size:14px;color:#e0e8e3}
+.inner-hero p{font-size:17px;color:#e0e8e3;line-height:1.9}
+.inner-layout{padding-block:56px;gap:40px}
+.inner-side{border:1px solid var(--line);border-radius:14px}
+.inner-side a{font-size:14px}
+.inner-content .label{font-size:12px}
+.inner-content h2{font-size:clamp(28px,3.7vw,42px);line-height:1.45}
+.info-card,.faq details,.inner-cta{border-radius:14px}
+.faq summary{min-height:44px;align-content:center}
+.contact-actions a{border-radius:9px}
+@media(max-width:760px){
+ .hero-intro{font-size:16px}
+ .hero h1{font-size:clamp(38px,10vw,60px)}
+ .hero-actions .button{font-size:15px}
+ .story-grid{gap:24px}
+ .section-title h2,.film-copy h2{font-size:30px}
+ .plan-card{padding:30px 22px}
+ .plan-card h2{font-size:30px}
+ .inner-layout{padding:32px 20px;gap:28px}
+ .inner-side{position:static;display:flex;flex-wrap:wrap;gap:6px 18px;padding:18px}
+ .inner-side strong{flex-basis:100%;margin:0}
+ .inner-side a{padding:7px 0}
+ .inner-content section{margin-bottom:36px}
+ .inner-cta{padding:26px!important}
+ .footer{gap:18px}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{transition:none!important}.hero-bg{animation:none!important}}
+@media print{.inner-hero{min-height:0;padding:24px;background:#fff;color:#12372a}.inner-hero p,.inner-hero .crumb{color:#12372a}.inner-side,.header-book,.hero-actions{display:none}.inner-layout{display:block}.info-card{box-shadow:none}}
